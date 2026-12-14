@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F8F3"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- LOGO -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🌿 FreshCheck"
+            android:textColor="#176B43"
+            android:textSize="30sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="YOUR SMART FOOD MANAGER"
+            android:textColor="#829387"
+            android:textSize="11sp"
+            android:letterSpacing="0.12"/>
+
+        <!-- BIENVENUE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bonjour ! 👋"
+            android:textColor="#263B2E"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:layout_marginTop="28dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gérez vos aliments intelligemment."
+            android:textColor="#718477"
+            android:textSize="14sp"
+            android:layout_marginTop="5dp"/>
+
+        <!-- IMAGE POMME -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="155dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="#E2F1E4"
+            android:padding="15dp"
+            android:layout_marginTop="22dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mangez frais,"
+                    android:textColor="#176B43"
+                    android:textSize="19sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="évitez le gaspillage !"
+                    android:textColor="#176B43"
+                    android:textSize="16sp"
+                    android:layout_marginTop="4dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Chaque aliment compte 🌱"
+                    android:textColor="#718477"
+                    android:textSize="12sp"
+                    android:layout_marginTop="9dp"/>
+
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/imgApple"
+                android:layout_width="115dp"
+                android:layout_height="115dp"
+                android:src="@drawable/green_apple"
+                android:scaleType="fitCenter"
+                android:contentDescription="Pomme verte"/>
+
+        </LinearLayout>
+
+        <!-- STATISTIQUES -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vue d'ensemble"
+            android:textColor="#263B2E"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="27dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="125dp"
+            android:orientation="horizontal"
+            android:layout_marginTop="14dp">
+
+            <!-- TOTAL -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="#FFFFFF"
+                android:layout_marginEnd="7dp"
+                android:padding="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🛒"
+                    android:textSize="25sp"/>
+
+                <TextView
+                    android:id="@+id/txtTotal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="#176B43"
+                    android:textSize="28sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Total aliments"
+                    android:textColor="#718477"
+                    android:textSize="12sp"/>
+
+            </LinearLayout>
+
+            <!-- EXPIRATION -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="#FFFFFF"
+                android:layout_marginStart="7dp"
+                android:padding="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⏰"
+                    android:textSize="25sp"/>
+
+                <TextView
+                    android:id="@+id/txtExpiring"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="#D68A22"
+                    android:textSize="28sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Bientôt périmés"
+                    android:textColor="#718477"
+                    android:textSize="12sp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- GESTION DES ALIMENTS -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gestion des aliments"
+            android:textColor="#263B2E"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="28dp"/>
+
+        <!-- SCANNER -->
+        <Button
+            android:id="@+id/btnScan"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="15dp"
+            android:text="📷 Scanner un produit"
+            android:textAllCaps="false"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#176B43"/>
+
+        <!-- AJOUTER -->
+        <Button
+            android:id="@+id/btnAdd"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="12dp"
+            android:text="+ Ajouter un aliment"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#238653"/>
+
+        <!-- LISTE -->
+        <Button
+            android:id="@+id/btnList"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:text="📋 Mes aliments"
+            android:textAllCaps="false"
+            android:textSize="15sp"
+            android:textColor="#176B43"
+            android:backgroundTint="#DCEEE1"/>
+
+        <!-- STATISTIQUES -->
+        <Button
+            android:id="@+id/btnStats"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:text="📊 Mes statistiques"
+            android:textAllCaps="false"
+            android:textSize="15sp"
+            android:textColor="#176B43"
+            android:backgroundTint="#DCEEE1"/>
+
+        <!-- PIED DE PAGE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="FreshCheck - Eat Fresh, Waste Less 🌿"
+            android:textColor="#829387"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="15dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

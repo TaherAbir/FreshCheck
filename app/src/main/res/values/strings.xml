@@ -1,0 +1,13 @@
+<resources>
+
+    <string-array name="food_categories">
+        <item>Fruits</item>
+        <item>Légumes</item>
+        <item>Produits laitiers</item>
+        <item>Viandes</item>
+        <item>Boissons</item>
+        <item>Autres</item>
+    </string-array>
+
+    <string name="app_name">FreshCheck</string>
+</resources>
